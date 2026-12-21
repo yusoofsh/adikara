@@ -17,6 +17,7 @@
 		"hono": "^4.7.6",
 		"drizzle-orm": "^0.45.4",
 		"pg": "^8.23.1",
+		"@better-auth/passkey": "^1.7.30",
 		"better-auth": "^1.7.30",
 		"ai": "^4.2.8",
 		"@ai-sdk/google": "^1.2.3",
