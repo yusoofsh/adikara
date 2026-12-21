@@ -29,6 +29,7 @@
 		"@tauri-apps/cli": "^2.13.0"
 	},
 	"dependencies": {
+		"@better-auth/passkey": "^1.7.30",
 		"@hookform/resolvers": "^3.10.0",
 		"@orpc/client": "^1.17.3",
 		"@orpc/react-query": "^1.17.3",
