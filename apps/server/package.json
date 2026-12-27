@@ -17,17 +17,17 @@
 		"hono": "^4.7.6",
 		"drizzle-orm": "^0.45.4",
 		"pg": "^8.23.1",
-		"@better-auth/passkey": "^1.7.30",
-		"better-auth": "^1.7.30",
+		"@better-auth/passkey": "^1.7.31",
+		"better-auth": "^1.7.31",
 		"ai": "^4.2.8",
 		"@ai-sdk/google": "^1.2.3",
-		"@orpc/server": "^1.17.3",
-		"@orpc/client": "^1.17.3"
+		"@orpc/server": "^1.17.4",
+		"@orpc/client": "^1.17.4"
 	},
 	"devDependencies": {
 		"tsc-alias": "^1.9.12",
 		"typescript": "^5.8.2",
-		"@types/bun": "^1.4.5",
+		"@types/bun": "^1.5.0",
 		"drizzle-kit": "^0.31.11",
 		"@types/pg": "^8.23.1"
 	}
