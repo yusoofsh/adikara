@@ -19,7 +19,7 @@
 		"pg": "^8.23.1",
 		"@better-auth/passkey": "^1.7.30",
 		"better-auth": "^1.7.30",
-		"ai": "^4.2.8",
+		"ai": "^7.1.15",
 		"@ai-sdk/google": "^1.2.3",
 		"@orpc/server": "^1.17.3",
 		"@orpc/client": "^1.17.3"
